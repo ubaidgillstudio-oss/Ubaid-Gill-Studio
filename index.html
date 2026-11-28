@@ -3,7 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ubaid Gill Studio – Freelance Services & Orders</title>
+<meta name="description" content="Ubaid Gill Services: web development, social media services, graphic designing, video editing and data analysis. Place your order online.">
+<meta name="theme-color" content="#0b63f6">
+<meta property="og:title" content="Ubaid Gill Services – Freelance Services & Orders">
+<meta property="og:description" content="Professional and creative freelance services for your business and personal needs.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Ubaid Gill Services – Freelance Services & Orders</title>
 <style>
 :root{--b:#0b63f6;--bd:#0a3fa8;--sky:#e8f1ff;--ink:#0d1b3d;--mut:#5b6b8c;--bg:#fff;--line:#d9e4f7;--navy:#0a1f4d;--r:16px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -84,28 +92,34 @@ footer{background:var(--navy);color:#cfe0ff;padding:36px 0 20px;margin-top:20px}
 #gate{position:fixed;inset:0;z-index:200;background:linear-gradient(135deg,#fff 50%,var(--sky));overflow:auto;display:none;align-items:center;justify-content:center;padding:20px}#gate.on{display:flex}.gc{width:min(100%,420px);background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(11,99,246,.12)}.gc input{margin:4px 0 10px}.lk{background:none;border:0;color:var(--b);font:inherit;font-weight:700;cursor:pointer;padding:0}.gg{width:100%;margin-top:6px}
 #ad{margin:24px auto;padding:10px;border:1px dashed var(--line);border-radius:14px;text-align:center;max-width:728px}#ad small{display:block;color:var(--mut);font-size:.7rem}#ad img{max-width:100%;border-radius:10px}
 @media(max-width:780px){.hg,.fg{grid-template-columns:1fr}#mb{display:block}nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:16px;border-bottom:1px solid var(--line)}nav ul.open{display:flex}.hero{padding:32px 0}}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 14px}.soc a{margin:0;border:1px solid #3b5aa3;border-radius:999px;padding:6px 14px;font-weight:600;font-size:.9rem}.soc a:hover{background:#fff;color:var(--navy)}
+.wab{background:#128c4a}.wab:hover{background:#0c6b38}
+#wf{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:90;display:none;align-items:center;gap:8px;background:#128c4a;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 18px;box-shadow:0 8px 22px rgba(0,0,0,.28)}#wf.on{display:flex}
+#ib{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:300;display:none;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;box-shadow:0 12px 34px rgba(13,27,61,.25);max-width:520px;margin:0 auto}#ib.on{display:flex}#ib p{margin:0;flex:1;font-weight:600;font-size:.95rem}#ib .btn{padding:9px 18px}#ibx{background:none;border:0;font-size:24px;line-height:1;color:var(--mut);cursor:pointer;padding:4px 8px}
+.trust{display:flex;gap:8px 18px;flex-wrap:wrap;margin:14px 0 0;padding:0;list-style:none;color:var(--bd);font-weight:600;font-size:.95rem}
+.pwr{position:relative;margin:4px 0 10px}.pwr input{margin:0;padding-right:48px}.pwt{position:absolute;right:4px;top:50%;transform:translateY(-50%);background:none;border:0;cursor:pointer;font-size:20px;line-height:1;padding:8px 10px;color:var(--mut)}.pwt:hover{color:var(--b)}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <div id="gate" role="dialog" aria-modal="true" aria-label="Account"><div class="gc">
-<h2 style="color:var(--bd);margin-bottom:12px">Ubaid Gill Studio</h2>
+<h2 style="color:var(--bd);margin-bottom:12px">Ubaid Gill Services</h2>
 <form id="gu" novalidate><h3 style="margin-bottom:8px">Create Account</h3>
 <label for="gn">Name</label><input id="gn" autocomplete="name" required>
 <label for="ge">Email</label><input id="ge" type="email" autocomplete="email" required>
-<label for="gp">Password (min 8 characters)</label><input id="gp" type="password" minlength="8" autocomplete="new-password" required>
+<label for="gp">Password (min 8 characters)</label><div class="pwr"><input id="gp" type="password" minlength="8" autocomplete="new-password" required><button type="button" class="pwt" data-t="gp" aria-label="Show password" aria-pressed="false">👁</button></div>
 <button class="btn gg">Create Account</button><button type="button" class="btn o gg gog">Continue with Google</button>
 <p>You already have an account? <button type="button" class="lk" id="g2i">Sign In</button></p></form>
 <form id="gi" novalidate hidden><h3 style="margin-bottom:8px">Sign In</h3>
 <label for="ie">Email</label><input id="ie" type="email" autocomplete="email" required>
-<label for="ip">Password</label><input id="ip" type="password" autocomplete="current-password" required>
+<label for="ip">Password</label><div class="pwr"><input id="ip" type="password" autocomplete="current-password" required><button type="button" class="pwt" data-t="ip" aria-label="Show password" aria-pressed="false">👁</button></div>
 <button class="btn gg">Sign In</button><button type="button" class="btn o gg gog">Continue with Google</button>
 <p>New here? <button type="button" class="lk" id="g2u">Create Account</button></p></form>
 <p class="msg" id="gm" role="alert"></p>
 <p id="gdev" hidden style="color:var(--mut)">Setup required: add your Firebase settings in CONFIG to enable Sign Up, Sign In and Google login.<br><button type="button" class="lk" id="gpv">Preview site (setup mode)</button></p>
 </div></div>
 <header><div class="wrap nav">
-<a class="brand" href="#home"><img src="Ulogo.png" alt="" onerror="this.style.display='none'">Ubaid Gill Studio</a>
+<a class="brand" href="#home"><img src="Ulogo.png" alt="" onerror="this.style.display='none'">Ubaid Gill Services</a>
 <button id="mb" aria-label="Menu" aria-expanded="false">☰</button>
 <nav aria-label="Main"><ul id="menu">
 <li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
@@ -116,6 +130,7 @@ footer{background:var(--navy);color:#cfe0ff;padding:36px 0 20px;margin-top:20px}
 <section class="hero" id="home"><div class="wrap hg">
 <div><h1>Hi, I am <span>Ubaid Gill.</span><br>I am a Freelancer.</h1>
 <p>You can get professional and creative services for your business and personal needs.</p>
+<ul class="trust"><li>✔ Direct contact with me</li><li>✔ Clear communication</li><li>✔ Work made for your needs</li></ul>
 <div class="acts"><a class="btn" href="#services">Place an Order</a><a class="btn o" href="#portfolio">View Portfolio</a></div></div>
 <div class="pw"><div class="ph"><span>Add your photo<br><small>ubed.jpeg</small></span><img src="ubaid.jpeg" alt="Ubaid Gill" onerror="this.remove()"></div></div>
 </div></section>
@@ -141,21 +156,25 @@ footer{background:var(--navy);color:#cfe0ff;padding:36px 0 20px;margin-top:20px}
 </form></div></section>
 
 <section id="portfolio" style="background:var(--sky)"><div class="wrap">
-<div class="ttl"><h2>Portfolio</h2><p>Add your work images as assets/work1.jpg … work6.jpg</p></div>
+<div class="ttl"><h2>Portfolio</h2><p>A selection of my work across web, design, video and data.</p></div>
 <div class="pg" id="pg"></div></div></section>
 
 <section id="about"><div class="wrap" style="max-width:720px;text-align:center">
 <div class="ttl"><h2>About</h2></div>
-<p>Hi, I am Ubaid Gill, a freelancer offering web development, social media services, graphic designing and video editing. Place your order directly with Ubaid Gill Studio and I will contact you personally.</p></div></section>
+<p>Hi, I am Ubaid Gill, a freelancer offering web development, social media services, graphic designing and video editing. Place your order directly with Ubaid Gill Services and I will contact you personally.</p></div></section>
 
 <section id="contact" style="padding-top:0"><div class="wrap" style="text-align:center">
-<div class="ttl"><h2>Contact</h2></div><p id="ci" style="color:var(--mut)">Contact details coming soon. Use the order form above.</p></div></section>
+<div class="ttl"><h2>Contact</h2></div><p id="ci" style="color:var(--mut)">Place your order using the form above and I will contact you personally.</p>
+<p id="cw" hidden style="margin-top:14px"><a class="btn wab" id="cwa" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></p></div></section>
 <div class="wrap"><aside id="ad" hidden aria-label="Advertisement"></aside></div>
 </main>
 
-<footer><div class="wrap"><b style="color:#fff;font-size:1.1rem">Ubaid Gill Studio</b>
+<footer><div class="wrap"><b style="color:#fff;font-size:1.1rem">Ubaid Gill Services</b>
 <p><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a></p>
-<div id="soc"></div><small>© <span id="yr"></span> Ubaid Gill Studio. All rights reserved.</small></div></footer>
+<div id="soc" class="soc"></div><small>© <span id="yr"></span> Ubaid Gill Services. All rights reserved.</small></div></footer>
+
+<a id="wf" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">💬 WhatsApp</a>
+<div id="ib" role="dialog" aria-label="Install app"><p>Install the Ubaid Gill Services app on your device.</p><button class="btn" id="ibi" type="button">Install</button><button id="ibx" type="button" aria-label="Close">×</button></div>
 
 <script>
 /* ===== CONFIGURATION – owner fills these in ===== */
@@ -166,8 +185,9 @@ const CONFIG={
        adsenseClient:"",adsenseSlot:"", // Google AdSense: "ca-pub-XXXX" and slot id
        customImage:"",customLink:""},   // or your own banner: image path + link
   siteUrl:"",                 // real website URL used by Share (falls back to current page)
-  contact:{email:"",whatsapp:"",phone:""},
-  social:[]                   // e.g. [{name:"Instagram",url:"https://..."}]
+  contact:{email:"",whatsapp:"",phone:""},   // whatsapp: digits only with country code, e.g. "923001234567"
+  social:[                    // paste your profile links; empty ones stay hidden
+    {name:"Instagram",url:""},{name:"Facebook",url:""},{name:"TikTok",url:""},{name:"YouTube",url:""}]
 };
 /* ===== SERVICES & FORM SCHEMA – edit here to add options ===== */
 const F={
@@ -206,7 +226,9 @@ $("#menu").onclick=e=>{if(e.target.tagName==="A")$("#menu").classList.remove("op
 $("#pg").innerHTML=[1,2,3,4,5,6].map(n=>`<div class="pi"><img src="assets/work${n}.jpg" alt="Portfolio work ${n}" onerror="this.remove()">Work ${n}</div>`).join("");
 const c=CONFIG.contact,ci=[c.email&&`Email: ${esc(c.email)}`,c.whatsapp&&`WhatsApp: ${esc(c.whatsapp)}`,c.phone&&`Phone: ${esc(c.phone)}`].filter(Boolean);
 if(ci.length)$("#ci").innerHTML=ci.join(" · ");
-$("#soc").innerHTML=CONFIG.social.map(s=>`<a href="${encodeURI(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("");
+$("#soc").innerHTML=CONFIG.social.filter(s=>s.url).map(s=>`<a href="${encodeURI(s.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(s.name)}">${esc(s.name)}</a>`).join("");
+const wn=String(c.whatsapp||"").replace(/\D/g,"");
+if(wn){const u="https://wa.me/"+wn+"?text="+encodeURIComponent("Hello Ubaid, I would like to place an order.");$("#cwa").href=u;$("#wf").href=u;$("#cw").hidden=false;$("#wf").classList.add("on")}
 function esc(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}
 /* ===== SERVICE SELECTION ===== */
 $("#cats").innerHTML=Object.keys(S).map(k=>`<button type="button" class="card" data-c="${k}" aria-pressed="false"><i>${S[k].i}</i><b>${k}</b></button>`).join("");
@@ -244,7 +266,7 @@ $("#of").onsubmit=async e=>{e.preventDefault();if(busy)return;const fm=$("#fm");
  if(why){busy=false;$("#sub").disabled=false;$("#sub").textContent="Submit Order";return fm.textContent=why}
  $("#sub").textContent="Submitting…";
  orderId=orderId||newId();
- const wa=$("#wa").value.trim(),data={access_key:CONFIG.web3formsKey,subject:`New order ${orderId} – ${sub}`,from_name:"Ubaid Gill Studio Website",
+ const wa=$("#wa").value.trim(),data={access_key:CONFIG.web3formsKey,subject:`New order ${orderId} – ${sub}`,from_name:"Ubaid Gill Services Website",
   order_id:orderId,category:cat,service:sub,email:em,whatsapp:wa||"(not given)",account_verified:"yes",...Object.fromEntries(Object.entries(vals).filter(([,v])=>v))};
  try{const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});
   const d=await r.json();if(!d.success)throw 0;busy=false;$("#sub").textContent="Submit Order";window.deliveryPlay(orderId)}
@@ -276,12 +298,12 @@ var ENV='<g id="dvEnv"><g id="dvPaper" class="fb"><rect x="-70" y="-80" width="1
 function build(){
   root=document.createElement("div");root.id="dv";
   root.setAttribute("role","dialog");root.setAttribute("aria-label","Order submitted");
-  root.innerHTML='<button id="dvSkip" type="button">Skip ›</button><svg id="dvScene" viewBox="0 0 560 420" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg"><rect x="-3000" y="352" width="6560" height="900" fill="#64748b"/><rect x="-3000" y="352" width="6560" height="10" fill="#94a3b8"/><g id="dvBg">'+world()+'</g>'+SHOP+RIDER+ENV+'</svg><div id="dvFinal"><div class="t"><h2>Congratulations!</h2><p>Your order has been submitted.</p></div><div id="dvCoin"><svg viewBox="0 0 100 100"><polygon points="'+badge()+'" fill="#1d89ee" stroke="#1d89ee" stroke-width="2" stroke-linejoin="round"/><path id="dvTick" class="dvtick" d="M29 52L44 67L72 36" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="t"><p>Thanks for trusting Ubaid Gill Studio and this deal!</p></div><div class="t"><span id="dvOid"></span></div><div class="t dvbtns"><button class="btn" id="dvAgain" type="button">New Order</button><button class="btn o" id="dvShare" type="button">Share</button></div></div>';
+  root.innerHTML='<button id="dvSkip" type="button">Skip ›</button><svg id="dvScene" viewBox="0 0 560 420" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg"><rect x="-3000" y="352" width="6560" height="900" fill="#64748b"/><rect x="-3000" y="352" width="6560" height="10" fill="#94a3b8"/><g id="dvBg">'+world()+'</g>'+SHOP+RIDER+ENV+'</svg><div id="dvFinal"><div class="t"><h2>Congratulations!</h2><p>Your order has been submitted.</p></div><div id="dvCoin"><svg viewBox="0 0 100 100"><polygon points="'+badge()+'" fill="#1d89ee" stroke="#1d89ee" stroke-width="2" stroke-linejoin="round"/><path id="dvTick" class="dvtick" d="M29 52L44 67L72 36" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="t"><p>Thanks for trusting Ubaid Gill Services and this deal!</p></div><div class="t"><span id="dvOid"></span></div><div class="t dvbtns"><button class="btn" id="dvAgain" type="button">New Order</button><button class="btn o" id="dvShare" type="button">Share</button></div></div>';
   document.body.appendChild(root);
   $("dvSkip").addEventListener("click",finish);
   $("dvAgain").addEventListener("click",function(){location.href=location.pathname+"#services";location.reload()});
   $("dvShare").addEventListener("click",function(){
-    var b=this,d={title:"Ubaid Gill Studio",text:"Freelance services by Ubaid Gill",url:(CONFIG.siteUrl||location.href).split("#")[0]};
+    var b=this,d={title:"Ubaid Gill Services",text:"Freelance services by Ubaid Gill",url:(CONFIG.siteUrl||location.href).split("#")[0]};
     if(navigator.share){navigator.share(d).catch(function(){})}
     else if(navigator.clipboard){navigator.clipboard.writeText(d.url).then(function(){b.textContent="Link copied"})}
   });
@@ -384,6 +406,30 @@ else{const B="https://www.gstatic.com/firebasejs/10.14.1/";
   try{await A.signInWithEmailAndPassword(auth,$("#ie").value.trim(),$("#ip").value);gm("")}catch(x){gm(em(x),"bad")}};
  document.querySelectorAll(".gog").forEach(b=>b.onclick=async()=>{try{await A.signInWithPopup(auth,new A.GoogleAuthProvider());gm("")}catch(x){gm(em(x),"bad")}});
  $("#outb").onclick=()=>A.signOut(auth)}
+</script>
+<script>
+/* ===== PASSWORD SHOW / HIDE ===== */
+document.querySelectorAll(".pwt").forEach(function(b){
+  b.addEventListener("click",function(){
+    var i=document.getElementById(b.getAttribute("data-t")),show=i.type==="password";
+    i.type=show?"text":"password";
+    b.textContent=show?"🙈":"👁";
+    b.setAttribute("aria-label",show?"Hide password":"Show password");
+    b.setAttribute("aria-pressed",show);
+  });
+});
+</script>
+<script>
+/* ===== INSTALL APP (PWA) ===== */
+(function(){
+if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});
+var dp=null,ib=document.getElementById("ib"),K="ugs-install-dismissed";
+function dismissed(){try{return localStorage.getItem(K)==="1"}catch(e){return false}}
+addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;if(dismissed())return;setTimeout(function(){if(dp)ib.classList.add("on")},5000)});
+document.getElementById("ibi").onclick=function(){if(!dp)return;ib.classList.remove("on");dp.prompt();dp.userChoice.finally(function(){dp=null})};
+document.getElementById("ibx").onclick=function(){ib.classList.remove("on");try{localStorage.setItem(K,"1")}catch(e){}};
+addEventListener("appinstalled",function(){ib.classList.remove("on");dp=null});
+})();
 </script>
 </body>
 </html>
